@@ -1,0 +1,44 @@
+[
+  {
+    "input": {
+      "tables": {
+        "moderation_actions": {
+          "columns": ["action_id INTEGER", "content_id INTEGER", "reviewer_id INTEGER", "decision VARCHAR", "policy VARCHAR", "action_ts TIMESTAMP"],
+          "rows": [
+            [1, 1, 100, "remove", "spam", "2024-01-01 00:00:00"],
+            [2, 2, 100, "remove", "spam", "2024-01-01 04:00:00"],
+            [3, 3, 100, "remove", "spam", "2024-01-01 10:00:00"],
+            [4, 4, 101, "remove", "spam", "2024-01-01 00:00:00"]
+          ]
+        }
+      }
+    },
+    "expected_output": [
+      [100, 5.0]
+    ]
+  },
+  {
+    "input": {
+      "tables": {
+        "moderation_actions": {
+          "columns": ["action_id INTEGER", "content_id INTEGER", "reviewer_id INTEGER", "decision VARCHAR", "policy VARCHAR", "action_ts TIMESTAMP"],
+          "rows": [
+            [1, 1, 200, "remove", "spam", "2024-01-01 00:00:00"]
+          ]
+        }
+      }
+    },
+    "expected_output": []
+  },
+  {
+    "input": {
+      "tables": {
+        "moderation_actions": {
+          "columns": ["action_id INTEGER", "content_id INTEGER", "reviewer_id INTEGER", "decision VARCHAR", "policy VARCHAR", "action_ts TIMESTAMP"],
+          "rows": []
+        }
+      }
+    },
+    "expected_output": []
+  }
+]

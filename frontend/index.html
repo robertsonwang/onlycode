@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Python Practice Arena</title>
+    <link rel="icon" type="image/jpeg" sizes="48x48" href="assets/onlycode-favicon-48.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="512x512" href="assets/onlycode-icon-512.jpg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/onlycode-icon-180.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -68,6 +71,14 @@
         margin: 0;
         font-size: 1.3rem;
         font-weight: 700;
+      }
+
+      .title-logo {
+        display: block;
+        height: 2rem;
+        width: auto;
+        /* JPG has a white background; multiply blends it into the header card */
+        mix-blend-mode: multiply;
       }
 
       .subtitle {
@@ -364,7 +375,9 @@
     <div class="app">
       <section class="card header">
         <div>
-          <h1 class="title">OnlyCode</h1>
+          <h1 class="title">
+            <img class="title-logo" src="assets/onlycode-wordmark.jpg" alt="OnlyCode" />
+          </h1>
           <p class="subtitle">LeetCode-style practice with instant testcase feedback</p>
         </div>
         <div class="controls">

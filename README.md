@@ -1,6 +1,6 @@
-# OnlyCode
+<img width="1438" height="364" alt="onlycode-wordmark" src="https://github.com/user-attachments/assets/ee64cc04-27c9-495c-a782-d69f200756eb" />
 
-Local web app for practicing medium-difficulty LeetCode-style Python problems.
+I spun up this local web app, with a lot of help from Claude, to prepare for technical interviews for senior research engineer, machine learning engineer, and data science roles. I ended up getting to late stage interviews for all 3 roles and 2 offers. This repo contains problems spanning SQL, ML algorithms, and easy to medium difficulty LeetCode-style Python problems. Hope this helps someone else down the line!
 
 ## Stack
 

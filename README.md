@@ -1,6 +1,6 @@
 <img width="1438" height="364" alt="onlycode-wordmark" src="https://github.com/user-attachments/assets/ee64cc04-27c9-495c-a782-d69f200756eb" />
 
-I built this local web app, with a lot of help from Claude, to prepare for technical interviews for senior research engineer, machine learning engineer, and data science roles. I reached late-stage interviews for all three role types and received two offers. This repository contains a mix of SQL, machine learning, model-interpretability, GPU, and LeetCode-style Python problems for timed interview practice. I hope it helps someone else down the line.
+I built this local web app, with a lot of help from Claude, to prepare for technical interviews for senior research engineer, machine learning engineer, and data science roles. I reached late-stage interviews for all three role types and received three offers before accepting an L5 role at Google. This repository contains a mix of SQL, machine learning, model-interpretability, GPU, and LeetCode-style Python problems for timed interview practice. I hope it helps someone else down the line.
 
 ## Problem types
 
